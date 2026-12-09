@@ -3840,16 +3840,16 @@
         },
         {
             "name": "vimeo/psalm",
-            "version": "7.28.0",
+            "version": "7.29.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vimeo/psalm.git",
-                "reference": "05dedb9718df8f48111ebe7b53d69451b3bb63b7"
+                "reference": "dc03155d25413970650102924c97d8b9016082fb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vimeo/psalm/zipball/05dedb9718df8f48111ebe7b53d69451b3bb63b7",
-                "reference": "05dedb9718df8f48111ebe7b53d69451b3bb63b7",
+                "url": "https://api.github.com/repos/vimeo/psalm/zipball/dc03155d25413970650102924c97d8b9016082fb",
+                "reference": "dc03155d25413970650102924c97d8b9016082fb",
                 "shasum": ""
             },
             "require": {
@@ -3972,20 +3972,20 @@
                 "issues": "https://github.com/vimeo/psalm/issues",
                 "source": "https://github.com/vimeo/psalm"
             },
-            "time": "2026-12-05T00:25:04+00:00"
+            "time": "2026-12-05T22:16:44+00:00"
         },
         {
             "name": "webmozart/assert",
-            "version": "2.5.1",
+            "version": "2.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webmozarts/assert.git",
-                "reference": "e578132c01bd0c64108386ab20d8217cd175ddec"
+                "reference": "b0d359fa709f74e89a1bd1e83c502aed6209f4eb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webmozarts/assert/zipball/e578132c01bd0c64108386ab20d8217cd175ddec",
-                "reference": "e578132c01bd0c64108386ab20d8217cd175ddec",
+                "url": "https://api.github.com/repos/webmozarts/assert/zipball/b0d359fa709f74e89a1bd1e83c502aed6209f4eb",
+                "reference": "b0d359fa709f74e89a1bd1e83c502aed6209f4eb",
                 "shasum": ""
             },
             "require": {
@@ -4036,9 +4036,9 @@
             ],
             "support": {
                 "issues": "https://github.com/webmozarts/assert/issues",
-                "source": "https://github.com/webmozarts/assert/tree/2.5.1"
+                "source": "https://github.com/webmozarts/assert/tree/2.6.0"
             },
-            "time": "2026-11-15T13:41:13+00:00"
+            "time": "2026-12-09T11:00:09+00:00"
         },
         {
             "name": "weirdan/doctrine-psalm-plugin",
