@@ -13,8 +13,8 @@ FROM ghcr.io/terraform-linters/tflint:v0.66.0 AS tflint
 FROM alpine/helm:4.3.2 AS helm
 FROM golang:1.27-alpine AS golang
 FROM golangci/golangci-lint:v2.15.0 AS golangci-lint
-FROM goreleaser/goreleaser:v2.20.4 AS goreleaser
-FROM hadolint/hadolint:v2.15.1-alpine AS dockerfile-lint
+FROM goreleaser/goreleaser:v2.20.5 AS goreleaser
+FROM hadolint/hadolint:v2.16.1-alpine AS dockerfile-lint
 FROM registry.k8s.io/kustomize/kustomize:v5.8.3 AS kustomize
 FROM hashicorp/terraform:1.17.3 AS terraform
 FROM koalaman/shellcheck:v0.12.0 AS shellcheck
